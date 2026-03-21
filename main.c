@@ -60,7 +60,7 @@ int main(void)
 
         switch (choice)
         {
-            case 1:  // Создание новой пустой очереди
+            case 1:
             {
                 deque **temp = realloc(queues, (queue_count + 1) * sizeof(deque*));
                 if (!temp)
@@ -82,7 +82,7 @@ int main(void)
                 break;
             }
 
-            case 2:  // Создание копии
+            case 2:
             {
                 if (queue_count == 0)
                 {
@@ -119,7 +119,7 @@ int main(void)
                 break;
             }
 
-            case 3:  // Выбор очереди
+            case 3:
             {
                 if (queue_count == 0)
                 {
@@ -146,7 +146,7 @@ int main(void)
                 break;
             }
 
-            case 4:  // Добавление в начало
+            case 4:
             {
                 if (current_queue == -1)
                 {
@@ -164,7 +164,7 @@ int main(void)
                 break;
             }
 
-            case 5:  // Добавление в конец
+            case 5:
             {
                 if (current_queue == -1)
                 {
@@ -182,7 +182,7 @@ int main(void)
                 break;
             }
 
-            case 6:  // Удаление из начала
+            case 6:
             {
                 if (current_queue == -1)
                 {
@@ -197,7 +197,7 @@ int main(void)
                 break;
             }
 
-            case 7:  // Удаление из конца
+            case 7:
             {
                 if (current_queue == -1)
                 {
@@ -212,7 +212,7 @@ int main(void)
                 break;
             }
 
-            case 8:  // Показать выбранную очередь
+            case 8:
             {
                 if (current_queue == -1)
                 {
@@ -226,13 +226,13 @@ int main(void)
                 break;
             }
 
-            case 9:  // Показать все очереди
+            case 9:
             {
                 print_all_queues();
                 break;
             }
 
-            case 0:  // Выход
+            case 0:
             {
                 cleanup_all_queues();
                 return 0;
